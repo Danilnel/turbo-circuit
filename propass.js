@@ -1,0 +1,1 @@
+window.TurboPass={claim(s,l){if(s.level<l||s.claimed.includes(l))return false;s.claimed.push(l);if(l===50){if(!s.owned.includes(4))s.owned.push(4)}else{s.money+=l*25}return true}};

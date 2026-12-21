@@ -1,0 +1,1 @@
+window.TurboSave={key:"turboCircuitSave",defaults:{money:1200,level:1,xp:0,races:0,wins:0,owned:[0],car:0,claimed:[]},load(){try{return {...this.defaults,...JSON.parse(localStorage.getItem(this.key)||"{}")}}catch(e){return {...this.defaults}}},save(s){localStorage.setItem(this.key,JSON.stringify(s))},reset(){localStorage.removeItem(this.key)}};

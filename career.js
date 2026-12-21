@@ -1,0 +1,1 @@
+window.TurboCareer={addXP(s,n){s.xp+=n;while(s.xp>=100){s.xp-=100;s.level++;s.money+=250}},completeRace(s){const reward=500;s.money+=reward;s.races++;s.wins++;this.addXP(s,65);return reward}};
